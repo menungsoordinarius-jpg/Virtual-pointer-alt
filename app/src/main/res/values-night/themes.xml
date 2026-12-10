@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PointerTest" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/oneui_primary</item>
+        <item name="colorOnPrimary">@color/oneui_on_primary</item>
+        <item name="colorPrimaryContainer">@color/oneui_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/oneui_on_primary_container</item>
+        <item name="colorSecondary">@color/oneui_primary</item>
+        <item name="colorOnSecondary">@color/oneui_on_primary</item>
+        <item name="colorSecondaryContainer">@color/oneui_primary_container</item>
+        <item name="colorOnSecondaryContainer">@color/oneui_on_primary_container</item>
+
+        <item name="android:colorBackground">@color/oneui_background</item>
+        <item name="colorSurface">@color/oneui_card</item>
+        <item name="colorSurfaceVariant">@color/oneui_mode_unselected_bg</item>
+        <item name="colorOnBackground">@color/oneui_text_primary</item>
+        <item name="colorOnSurface">@color/oneui_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/oneui_text_secondary</item>
+        <item name="colorOutline">@color/oneui_divider</item>
+        <item name="colorOutlineVariant">@color/oneui_divider</item>
+
+        <item name="oneUiBackgroundColor">@color/oneui_background</item>
+        <item name="oneUiCardColor">@color/oneui_card</item>
+        <item name="oneUiDividerColor">@color/oneui_divider</item>
+        <item name="oneUiTextPrimary">@color/oneui_text_primary</item>
+        <item name="oneUiTextSecondary">@color/oneui_text_secondary</item>
+        <item name="oneUiModeUnselectedColor">@color/oneui_mode_unselected_bg</item>
+        <item name="oneUiConsoleBackgroundColor">@color/oneui_console_bg</item>
+        <item name="oneUiConsoleTextColor">@color/oneui_console_text</item>
+        <item name="oneUiDangerColor">@color/oneui_danger</item>
+        <item name="oneUiChipWarnTextColor">@color/oneui_chip_warn_text</item>
+
+        <item name="android:statusBarColor">@color/oneui_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/oneui_background</item>
+    </style>
+</resources>

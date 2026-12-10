@@ -1,0 +1,13 @@
+{
+  "name": "Vitual pointer REMIX",
+  "description": "A diagnostic tool to verify Shizuku-based mouse event injection and system cursor behavior on Android devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "version": [
+    "0",
+    "3",
+    "0"
+  ]
+}

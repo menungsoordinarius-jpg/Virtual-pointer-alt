@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="oneui_background">#F7F7F7</color>
+    <color name="oneui_card">#FFFFFF</color>
+    <color name="oneui_divider">#E5E5EA</color>
+    <color name="oneui_text_primary">#000000</color>
+    <color name="oneui_text_secondary">#6E6E73</color>
+    <color name="oneui_primary">#3E91FF</color>
+    <color name="oneui_on_primary">#FFFFFF</color>
+    <color name="oneui_primary_container">#E5F0FF</color>
+    <color name="oneui_on_primary_container">#0A56B8</color>
+    <color name="oneui_mode_unselected_bg">#F0F0F5</color>
+
+    <color name="oneui_chip_green_bg">#DCFCE7</color>
+    <color name="oneui_chip_green_stroke">#86EFAC</color>
+    <color name="oneui_chip_green_text">#166534</color>
+
+    <color name="oneui_chip_red_bg">#FEE2E2</color>
+    <color name="oneui_chip_red_stroke">#FCA5A5</color>
+    <color name="oneui_chip_red_text">#991B1B</color>
+
+    <color name="oneui_chip_warn_bg">#FEF3C7</color>
+    <color name="oneui_chip_warn_stroke">#FCD34D</color>
+    <color name="oneui_chip_warn_text">#92400E</color>
+
+    <color name="oneui_danger">#DC2626</color>
+    <color name="oneui_console_bg">#F2F2F7</color>
+    <color name="oneui_console_text">#1C1C1E</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

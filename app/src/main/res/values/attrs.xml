@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="oneUiBackgroundColor" format="color" />
+    <attr name="oneUiCardColor" format="color" />
+    <attr name="oneUiDividerColor" format="color" />
+    <attr name="oneUiTextPrimary" format="color" />
+    <attr name="oneUiTextSecondary" format="color" />
+    <attr name="oneUiModeUnselectedColor" format="color" />
+    <attr name="oneUiConsoleBackgroundColor" format="color" />
+    <attr name="oneUiConsoleTextColor" format="color" />
+    <attr name="oneUiDangerColor" format="color" />
+    <attr name="oneUiChipWarnTextColor" format="color" />
+</resources>

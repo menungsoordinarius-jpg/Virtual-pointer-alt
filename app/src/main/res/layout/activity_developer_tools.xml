@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/devRootCoordinator"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/oneUiBackgroundColor"
+    tools:context=".DeveloperToolsActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/devAppBarLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/oneUiBackgroundColor"
+        android:elevation="0dp"
+        app:elevation="0dp"
+        app:liftOnScroll="false">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/devToolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/oneUiBackgroundColor"
+            app:navigationContentDescription="@string/action_back"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:navigationIconTint="?attr/oneUiTextPrimary"
+            app:title="@string/developer_tools_title"
+            app:titleTextColor="?attr/oneUiTextPrimary" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/devScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="24dp">
+
+            <!-- Label Kelompok: Informasi Perangkat & Layar -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="6dp"
+                android:text="@string/section_device_info"
+                android:textColor="?attr/oneUiTextSecondary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <!-- Kartu Informasi Perangkat -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.PointerTest.OneUiCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:id="@+id/tvDeviceInfo"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:lineSpacingExtra="4dp"
+                        android:tag="device_info_text"
+                        android:textColor="?attr/oneUiTextPrimary"
+                        android:textSize="13sp"
+                        tools:text="Layar: 1080x2400 px (411x914 dp) | Density: 420 dpi | Rotasi: 0° | Android 14 (API 34)" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Label Kelompok: Koordinat Target Suntik -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="6dp"
+                android:text="@string/section_coordinates"
+                android:textColor="?attr/oneUiTextSecondary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <!-- Kartu Koordinat X/Y -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.PointerTest.OneUiCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:hint="@string/hint_coord_x"
+                        app:boxStrokeColor="@color/oneui_primary"
+                        app:hintTextColor="?attr/oneUiTextSecondary">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etCoordX"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="numberSigned"
+                            android:tag="coord_x_input"
+                            android:text="540"
+                            android:textColor="?attr/oneUiTextPrimary" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:hint="@string/hint_coord_y"
+                        app:boxStrokeColor="@color/oneui_primary"
+                        app:hintTextColor="?attr/oneUiTextSecondary">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/etCoordY"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:inputType="numberSigned"
+                            android:tag="coord_y_input"
+                            android:text="1200"
+                            android:textColor="?attr/oneUiTextPrimary" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <Button
+                        android:id="@+id/btnResetCenter"
+                        style="@style/Widget.PointerTest.SecondaryActionButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:tag="reset_center_button"
+                        android:text="@string/action_center" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Banner Hitung Mundur -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardCountdown"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:visibility="gone"
+                app:cardBackgroundColor="@color/oneui_chip_warn_bg"
+                app:cardCornerRadius="28dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="0dp"
+                tools:visibility="visible">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="16dp">
+
+                    <ProgressBar
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:indeterminate="true" />
+
+                    <TextView
+                        android:id="@+id/tvCountdown"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:tag="countdown_banner_text"
+                        android:textColor="?attr/oneUiChipWarnTextColor"
+                        android:textSize="13sp"
+                        android:textStyle="bold"
+                        tools:text="Menyuntik dalam 5 detik..." />
+
+                    <Button
+                        android:id="@+id/btnCancelCountdown"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:minHeight="48dp"
+                        android:tag="cancel_countdown_button"
+                        android:text="@string/action_cancel"
+                        android:textColor="?attr/oneUiChipWarnTextColor"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Label Kelompok: Tombol Tes Event -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="6dp"
+                android:text="@string/section_test_events"
+                android:textColor="?attr/oneUiTextSecondary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <!-- Kartu Tombol Tes Event -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.PointerTest.OneUiCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:text="@string/test_events_helper"
+                        android:textColor="?attr/oneUiTextSecondary"
+                        android:textSize="12sp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:orientation="horizontal">
+
+                        <Button
+                            android:id="@+id/btnTestHover"
+                            style="@style/Widget.PointerTest.SecondaryActionButton"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:tag="test_hover_button"
+                            android:text="@string/test_btn_hover" />
+
+                        <Button
+                            android:id="@+id/btnTestLeftClick"
+                            style="@style/Widget.PointerTest.SecondaryActionButton"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:layout_weight="1"
+                            android:tag="test_left_click_button"
+                            android:text="@string/test_btn_left_click" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:orientation="horizontal">
+
+                        <Button
+                            android:id="@+id/btnTestRightClick"
+                            style="@style/Widget.PointerTest.SecondaryActionButton"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:tag="test_right_click_button"
+                            android:text="@string/test_btn_right_click" />
+
+                        <Button
+                            android:id="@+id/btnTestScrollUp"
+                            style="@style/Widget.PointerTest.SecondaryActionButton"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:layout_weight="1"
+                            android:tag="test_scroll_up_button"
+                            android:text="@string/test_btn_scroll_up" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="8dp"
+                        android:orientation="horizontal">
+
+                        <Button
+                            android:id="@+id/btnTestScrollDown"
+                            style="@style/Widget.PointerTest.SecondaryActionButton"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:tag="test_scroll_down_button"
+                            android:text="@string/test_btn_scroll_down" />
+
+                        <Button
+                            android:id="@+id/btnTestTouchTap"
+                            style="@style/Widget.PointerTest.SecondaryActionButton"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:layout_weight="1"
+                            android:tag="test_touch_tap_button"
+                            android:text="@string/test_btn_touch_tap" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <Button
+                            android:id="@+id/btnTestTouchLongPress"
+                            style="@style/Widget.PointerTest.SecondaryActionButton"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:tag="test_touch_long_press_button"
+                            android:text="@string/test_btn_touch_long_press" />
+
+                        <Button
+                            android:id="@+id/btnTestOverlay"
+                            style="@style/Widget.PointerTest.SecondaryActionButton"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:layout_weight="1"
+                            android:tag="test_overlay_button"
+                            android:text="@string/test_btn_overlay_show" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Label Kelompok: Investigasi Klik Kiri (Varian A - E) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="6dp"
+                android:text="@string/section_variants"
+                android:textColor="?attr/oneUiTextSecondary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <!-- Kartu Investigasi Varian A-E -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.PointerTest.OneUiCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="12dp"
+                        android:text="@string/variants_helper"
+                        android:textColor="?attr/oneUiTextSecondary"
+                        android:textSize="12sp" />
+
+                    <Button
+                        android:id="@+id/btnVariantA"
+                        style="@style/Widget.PointerTest.SecondaryActionButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:tag="btn_variant_a"
+                        android:text="@string/variant_a_title" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="10dp"
+                        android:text="@string/variant_a_desc"
+                        android:textColor="?attr/oneUiTextSecondary"
+                        android:textSize="12sp" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="?attr/oneUiDividerColor" />
+
+                    <Button
+                        android:id="@+id/btnVariantB"
+                        style="@style/Widget.PointerTest.SecondaryActionButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:tag="btn_variant_b"
+                        android:text="@string/variant_b_title" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="10dp"
+                        android:text="@string/variant_b_desc"
+                        android:textColor="?attr/oneUiTextSecondary"
+                        android:textSize="12sp" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="?attr/oneUiDividerColor" />
+
+                    <Button
+                        android:id="@+id/btnVariantC"
+                        style="@style/Widget.PointerTest.SecondaryActionButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:tag="btn_variant_c"
+                        android:text="@string/variant_c_title" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="10dp"
+                        android:text="@string/variant_c_desc"
+                        android:textColor="?attr/oneUiTextSecondary"
+                        android:textSize="12sp" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="?attr/oneUiDividerColor" />
+
+                    <Button
+                        android:id="@+id/btnVariantD"
+                        style="@style/Widget.PointerTest.SecondaryActionButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:tag="btn_variant_d"
+                        android:text="@string/variant_d_title" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="10dp"
+                        android:text="@string/variant_d_desc"
+                        android:textColor="?attr/oneUiTextSecondary"
+                        android:textSize="12sp" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="?attr/oneUiDividerColor" />
+
+                    <Button
+                        android:id="@+id/btnVariantE"
+                        style="@style/Widget.PointerTest.SecondaryActionButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="4dp"
+                        android:tag="btn_variant_e"
+                        android:text="@string/variant_e_title" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/variant_e_desc"
+                        android:textColor="?attr/oneUiTextSecondary"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Label Kelompok: Log Aktivitas -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:paddingBottom="6dp"
+                android:text="@string/section_log_console"
+                android:textColor="?attr/oneUiTextSecondary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <!-- Kartu Konsol Log -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.PointerTest.OneUiCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="end|center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingBottom="10dp">
+
+                        <Button
+                            android:id="@+id/btnCopyLog"
+                            style="@style/Widget.Material3.Button.TextButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:minHeight="48dp"
+                            android:tag="copy_log_button"
+                            android:text="@string/action_copy_log"
+                            android:textColor="@color/oneui_primary"
+                            android:textSize="13sp" />
+
+                        <Button
+                            android:id="@+id/btnClearLog"
+                            style="@style/Widget.Material3.Button.TextButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:minHeight="48dp"
+                            android:tag="clear_log_button"
+                            android:text="@string/action_clear_log"
+                            android:textColor="?attr/oneUiDangerColor"
+                            android:textSize="13sp" />
+                    </LinearLayout>
+
+                    <ScrollView
+                        android:id="@+id/scrollLog"
+                        android:layout_width="match_parent"
+                        android:layout_height="340dp"
+                        android:background="@drawable/bg_console"
+                        android:descendantFocusability="blocksDescendants"
+                        android:fillViewport="true"
+                        android:nestedScrollingEnabled="false"
+                        android:padding="12dp"
+                        android:scrollbars="vertical">
+
+                        <TextView
+                            android:id="@+id/tvLogContent"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="monospace"
+                            android:tag="log_console_output"
+                            android:textColor="?attr/oneUiConsoleTextColor"
+                            android:textIsSelectable="true"
+                            android:textSize="11sp"
+                            app:emojiCompatEnabled="false"
+                            tools:text="[02:00:00.123] [App] Pointer Test Siap" />
+                    </ScrollView>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

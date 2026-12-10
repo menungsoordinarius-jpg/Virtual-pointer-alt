@@ -1,0 +1,104 @@
+<resources>
+    <string name="app_name">Pointer Test</string>
+    <string name="accessibility_service_description">Membaca batas jendela keyboard (IME) untuk menyesuaikan tinggi zona sentuh pointer.</string>
+    <string name="tile_pointer_mouse_label">Pointer Mouse</string>
+    <string name="tile_pointer_normal_label">Pointer Biasa</string>
+    <string name="tile_state_active">Aktif</string>
+    <string name="tile_state_inactive">Mati</string>
+
+    <!-- Layar Utama (One UI) -->
+    <string name="section_status">Status</string>
+    <string name="section_mode">Mode</string>
+    <string name="section_options">Opsi</string>
+
+    <string name="label_app_version">Versi Aplikasi</string>
+    <string name="label_shizuku">Shizuku</string>
+    <string name="label_shizuku_permission">Izin Aplikasi</string>
+    <string name="label_accessibility_keyboard">Deteksi Keyboard (Aksesibilitas)</string>
+    <string name="label_backend">Backend</string>
+    <string name="label_window_type">Jenis jendela</string>
+    <string name="label_pointer_service">Status Pointer Service</string>
+
+    <string name="status_not_running">Tidak Berjalan</string>
+    <string name="status_permission_denied">Belum Diberikan</string>
+    <string name="status_permission_granted">Diberikan</string>
+    <string name="status_not_active">Tidak Aktif</string>
+    <string name="status_active_running">Aktif Berjalan</string>
+    <string name="status_accessibility_active">Aktif (Membaca IME)</string>
+    <string name="status_accessibility_inactive">Belum Aktif</string>
+    <string name="status_none">Tidak ada</string>
+    <string name="status_inactive_lower">Tidak aktif</string>
+
+    <string name="action_request_shizuku_permission">Minta Izin Shizuku</string>
+    <string name="action_shizuku_permission_granted">Izin Telah Diberikan</string>
+    <string name="action_refresh">Segarkan</string>
+
+    <string name="mode_mouse">Mouse</string>
+    <string name="mode_normal">Biasa</string>
+    <string name="mode_mouse_helper">Mode Mouse memprioritaskan pointer &amp; relative mouse bawaan Android (UHID / HID Shell via Shizuku) agar kamera relatif berfungsi.</string>
+
+    <string name="action_start_pointer">Mulai Pointer</string>
+    <string name="action_stop_pointer">Hentikan Pointer</string>
+
+    <string name="section_controller">Controller (Tahap 1)</string>
+    <string name="label_controller_status">Status Controller</string>
+    <string name="status_controller_off">Mati</string>
+    <string name="action_controller_on">Controller ON</string>
+    <string name="action_controller_off">Controller OFF</string>
+    <string name="action_controller_edit">Edit</string>
+    <string name="action_controller_edit_done">Selesai Edit</string>
+    <string name="controller_camera_sensitivity">Sensitivitas Kamera</string>
+    <string name="controller_camera_sensitivity_value">%.1fx</string>
+    <string name="controller_helper">Tombol melayang &amp; keyboard UHID aktif saat Controller ON. Mouse virtual UHID/HID bawaan sistem tetap aktif di Mode Mouse meski Controller OFF.</string>
+
+    <string name="option_hover_realtime">Hover real-time (mode mouse)</string>
+    <string name="option_hover_realtime_helper">Kursor aplikasi di bawah ikut bergerak saat jari digeser. Matikan jika sentuhan terasa terputus.</string>
+    <string name="option_click_mode">Gestur klik (eksperimental)</string>
+    <string name="option_click_mode_balanced">Seimbang</string>
+    <string name="option_click_mode_fast">Cepat</string>
+    <string name="option_click_mode_helper">Cepat: klik kiri tanpa jeda. Klik kanan memakai ketukan dua jari, dan ketuk dua kali menjadi klik ganda.</string>
+    <string name="option_force_accessibility">Paksa pakai aksesibilitas (tes)</string>
+    <string name="option_open_accessibility">Buka Pengaturan Aksesibilitas</string>
+    <string name="option_developer_tools">Alat pengembang</string>
+    <string name="option_developer_tools_subtitle">Info perangkat, koordinat uji, tombol suntik event, dan konsol log</string>
+    <string name="action_copy_log_main">Salin log</string>
+
+    <!-- Halaman Alat Pengembang -->
+    <string name="developer_tools_title">Alat pengembang</string>
+    <string name="action_back">Kembali</string>
+    <string name="section_device_info">Informasi Perangkat &amp; Layar</string>
+    <string name="section_coordinates">Koordinat Target Suntik (X, Y)</string>
+    <string name="hint_coord_x">Koordinat X (px)</string>
+    <string name="hint_coord_y">Koordinat Y (px)</string>
+    <string name="action_center">Tengah</string>
+    <string name="action_cancel">Batal</string>
+
+    <string name="section_test_events">Tombol Tes Event (Hitung Mundur 5 Detik)</string>
+    <string name="test_events_helper">Setiap tombol akan menunggu 5 detik agar Anda sempat berpindah ke aplikasi lain untuk menguji kemunculan kursor sistem.</string>
+    <string name="test_btn_hover">1. Hover Mouse (400px)</string>
+    <string name="test_btn_left_click">2. Klik Kiri Mouse</string>
+    <string name="test_btn_right_click">3. Klik Kanan Mouse</string>
+    <string name="test_btn_scroll_up">4a. Scroll Atas (+)</string>
+    <string name="test_btn_scroll_down">4b. Scroll Bawah (-)</string>
+    <string name="test_btn_touch_tap">5. Tap Jari (Touch)</string>
+    <string name="test_btn_touch_long_press">6. Long Press Jari (600ms)</string>
+    <string name="test_btn_overlay_show">7. Buka Overlay Tes</string>
+    <string name="test_btn_overlay_hide">7. Sembunyikan Overlay Tes</string>
+
+    <string name="section_variants">Investigasi Klik Kiri (Varian A - E)</string>
+    <string name="variants_helper">Menguji penyebab penolakan ACTION_DOWN SOURCE_MOUSE. Tiap tombol menunggu 5 detik, menyuntik DOWN lalu UP (jeda 60 ms), dan mencatat hasil tiap event ke log.</string>
+    <string name="variant_a_title">Klik kiri varian A</string>
+    <string name="variant_a_desc">A: Tanpa memanggil setActionButton sama sekali.</string>
+    <string name="variant_b_title">Klik kiri varian B</string>
+    <string name="variant_b_desc">B: HOVER_MOVE -&gt; HOVER_EXIT -&gt; Jeda 50ms -&gt; DOWN.</string>
+    <string name="variant_c_title">Klik kiri varian C</string>
+    <string name="variant_c_desc">C: Seperti klik kiri lama, tapi deviceId = -1 (virtual).</string>
+    <string name="variant_d_title">Klik kiri varian D</string>
+    <string name="variant_d_desc">D: Panggil MotionEvent.setDisplayId(0) lewat reflection.</string>
+    <string name="variant_e_title">Klik kiri varian E</string>
+    <string name="variant_e_desc">E: Perintah shell \'input mouse tap X Y\' via Shizuku.</string>
+
+    <string name="section_log_console">Log Aktivitas &amp; Respon Shizuku</string>
+    <string name="action_copy_log">Salin Log</string>
+    <string name="action_clear_log">Hapus</string>
+</resources>
